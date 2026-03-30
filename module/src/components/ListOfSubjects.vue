@@ -12,8 +12,6 @@
         @delete="onDelete"
       />
     </div>
-
-    />
   </div>
 </template>
 
